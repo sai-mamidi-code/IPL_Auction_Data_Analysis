@@ -28,7 +28,7 @@ To understand where the money went in the IPL 2023 auction: which teams spent th
 The Power BI dashboard includes:
 
 - **KPI cards:** Total Auction Spending, Actual Purchases, Retained Players, Unsold Players
-- **Slicers:** filter by Player Type (and a second slicer)
+- **Slicers:** filter by Team and Player Type
 - **Visuals:**
   - Team-wise Auction Spending
   - Top 10 Most Expensive Players
@@ -37,8 +37,6 @@ The Power BI dashboard includes:
   - Unsold Players by Category
   - Share of Total Auction Spending
   - Base Price vs Purchase Price (scatter)
-
-<!-- Add dashboard screenshot here: ![Dashboard](images/dashboard.png) -->
 
 ## Repository Structure
 
@@ -52,6 +50,8 @@ IPL_Auction_Data_Analysis/
 │   └── IPL_Auction_EDA_Charts.pdf
 ├── Power BI Dashboard/
 │   └── IPL_Auction_Dashboard.pbix
+├── images/
+│   └── dashboard.png
 └── README.md
 ```
 
@@ -60,7 +60,7 @@ IPL_Auction_Data_Analysis/
 | Column | Description |
 |---|---|
 | Player | Player name |
-| Base_Price | Base price (or retained marker) |
+| Base_Price | Base price in rupees; "Retained" for retained players |
 | Player_Type | Batsman, Bowler, All-rounder, Wicketkeeper |
 | Cost_Cr | Auction price in ₹ crore |
 | Cost_USD_000 | Auction price in thousand USD |
